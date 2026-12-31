@@ -1,0 +1,56 @@
+name: finanzas_flutter
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.34.0+38
+
+environment:
+  sdk: ^3.13.4
+
+dependencies:
+  animations: ^3.0.0
+  archive: ^4.3.0
+  ffi: ^2.2.0
+  file_selector: ^1.1.0
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.6.0
+  intl: ^0.20.3
+  path_provider: ^2.1.6
+  url_launcher: ^6.3.3
+  web: ^1.1.1
+  win32: ^6.4.0
+  xml: ^7.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  image: ^4.10.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - LICENSE
+    - assets/icono.png
+    - assets/iconos/
+  # Tipografías del diseño (incluidas en la app: funcionan sin internet).
+  fonts:
+    - family: DMSans
+      fonts:
+        - asset: assets/fonts/DMSans-Regular.ttf
+        - asset: assets/fonts/DMSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/DMSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/DMSans-Bold.ttf
+          weight: 700
+    - family: SpaceGrotesk
+      fonts:
+        - asset: assets/fonts/SpaceGrotesk-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/SpaceGrotesk-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/SpaceGrotesk-Bold.ttf
+          weight: 700
